@@ -1,0 +1,8 @@
+User Email: alice.smith@company.com
+Mobile: +44-7911-123456
+Card Number: 5425-2334-3010-9903
+Social Security: 987-65-4321
+Token: ghp_abcdefghijklmnopqrstuvwxyz12345
+Secret: MyS3cr3tP@ssw0rd!
+Birth Date: 1990-03-22
+Customer ID: CUST-9876543

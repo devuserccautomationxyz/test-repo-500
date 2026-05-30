@@ -1,0 +1,8 @@
+Customer Email: john.doe@example.com
+Phone: +1-555-0123
+Credit Card: 4532-1111-2222-3333
+SSN: 123-45-6789
+API Key: sk_live_YWJjZGVmZ2hpams=
+Password: SecurePass123!@#
+DOB: 1985-06-15
+Account ID: ACC-2024-001
